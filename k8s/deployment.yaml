@@ -1,0 +1,29 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: vol-forecast
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: vol-forecast
+  template:
+    metadata:
+      labels:
+        app: vol-forecast
+    spec:
+      containers:
+        - name: vol-forecast
+          image: vol-forecast:latest
+          imagePullPolicy: IfNotPresent   # image loaded into the cluster (kind load docker-image)
+          ports:
+            - containerPort: 9696
+          readinessProbe:
+            httpGet: {path: /health, port: 9696}
+            initialDelaySeconds: 3
+          livenessProbe:
+            httpGet: {path: /health, port: 9696}
+            initialDelaySeconds: 10
+          resources:
+            requests: {cpu: 100m, memory: 256Mi}
+            limits: {cpu: 500m, memory: 512Mi}

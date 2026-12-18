@@ -1,0 +1,31 @@
+{
+  "forecasts": [
+    {
+      "forecast_vol_next_session_pct": 1.1944,
+      "last_session": "2026-12-16",
+      "ticker": "ES=F",
+      "vol_today_pct": 0.8229
+    },
+    {
+      "forecast_vol_next_session_pct": 1.9605,
+      "last_session": "2026-12-16",
+      "ticker": "CL=F",
+      "vol_today_pct": 1.9562
+    },
+    {
+      "forecast_vol_next_session_pct": 1.4583,
+      "last_session": "2026-12-16",
+      "ticker": "GC=F",
+      "vol_today_pct": 1.3459
+    },
+    {
+      "forecast_vol_next_session_pct": 1.5644,
+      "last_session": "2026-12-16",
+      "ticker": "NQ=F",
+      "vol_today_pct": 1.3596
+    }
+  ],
+  "model": "Ridge (raw, alpha=10)",
+  "skipped_tickers": [],
+  "trained_until": "2026-12-15"
+}

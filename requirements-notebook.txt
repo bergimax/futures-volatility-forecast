@@ -1,0 +1,7 @@
+# Everything needed to run Capstone2.ipynb
+-r requirements.txt
+matplotlib==3.11.2
+seaborn==0.13.2
+yfinance==1.9.0   # only to re-download the data
+ipykernel==7.4.0
+nbconvert==7.18.0
